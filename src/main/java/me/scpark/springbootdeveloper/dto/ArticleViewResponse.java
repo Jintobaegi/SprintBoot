@@ -1,15 +1,14 @@
-package me.scpark.dto;
+package me.scpark.springbootdeveloper.dto;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import me.scpark.domain.Article;
+import me.scpark.springbootdeveloper.domain.Article;
 
 import java.time.LocalDateTime;
 
 @NoArgsConstructor
 @Getter
 public class ArticleViewResponse {
-
     private Long id;
     private String title;
     private String content;

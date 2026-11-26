@@ -1,4 +1,4 @@
-package me.scpark.controller;
+package me.scpark.springbootdeveloper.controller;
 
 import lombok.Getter;
 import lombok.Setter;

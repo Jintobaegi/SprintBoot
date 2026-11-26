@@ -1,11 +1,10 @@
-package me.scpark.dto;
+package me.scpark.springbootdeveloper.dto;
 
 import lombok.Getter;
-import me.scpark.domain.Article;
+import me.scpark.springbootdeveloper.domain.Article;
 
 @Getter
 public class ArticleListViewResponse {
-
     private final Long id;
     private final String title;
     private final String content;

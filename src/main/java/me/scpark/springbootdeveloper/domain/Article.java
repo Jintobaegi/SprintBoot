@@ -1,4 +1,4 @@
-package me.scpark.domain;
+package me.scpark.springbootdeveloper.domain;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -16,7 +16,6 @@ import java.time.LocalDateTime;
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
 public class Article {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id", updatable = false)

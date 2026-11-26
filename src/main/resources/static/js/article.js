@@ -1,3 +1,4 @@
+// ... 생략 ...
 // 삭제 기능
 const deleteButton = document.getElementById('delete-btn');
 
@@ -13,7 +14,6 @@ if (deleteButton) {
             });
     });
 }
-
 // 수정 기능
 const modifyButton = document.getElementById('modify-btn');
 
@@ -38,6 +38,8 @@ if (modifyButton) {
             });
     });
 }
+
+// ... 생략 ...
 
 // 생성 기능
 const createButton = document.getElementById('create-btn');

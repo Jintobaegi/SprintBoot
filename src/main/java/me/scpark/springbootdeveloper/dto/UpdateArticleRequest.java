@@ -1,4 +1,4 @@
-package me.scpark.dto;
+package me.scpark.springbootdeveloper.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -8,7 +8,6 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @Getter
 public class UpdateArticleRequest {
-
     private String title;
     private String content;
 }
